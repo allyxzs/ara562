@@ -1,0 +1,46 @@
+{
+  "eventos": [
+    {
+      "tipo": "culto",
+      "titulo": "Culto de domingo",
+      "data": "2026-12-20",
+      "horario": "18:00",
+      "local": "templo"
+    },
+    {
+      "tipo": "grupo",
+      "titulo": "Grupo de jovens",
+      "data": "2026-12-19",
+      "horario": "19:30",
+      "local": "salão"
+    }
+  ],
+  "voluntarios": [
+    {
+      "nome": "Ana",
+      "funcao": "recepção",
+      "data": "2026-12-20",
+      "horario": "17:30"
+    },
+    {
+      "nome": "Pedro",
+      "funcao": "som",
+      "data": "2026-12-20",
+      "horario": "17:00"
+    }
+  ],
+  "doacoes": [
+    {
+      "campanha": "campanha do telhado",
+      "valor": 500,
+      "data": "2026-12-10",
+      "doador": "família Lima"
+    },
+    {
+      "campanha": "cesta básica",
+      "valor": 200,
+      "data": "2026-12-12",
+      "doador": "anônimo"
+    }
+  ]
+}
